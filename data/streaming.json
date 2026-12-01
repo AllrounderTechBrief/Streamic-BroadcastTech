@@ -1,5 +1,16 @@
 [
   {
+    "title": "Post-quantum cryptography is still safe",
+    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are st…",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Tue, 01 Dec 2026 01:04:14 GMT",
+    "timestamp": 1796087054.0,
+    "isoDate": "2026-12-01T01:04:14+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
+  },
+  {
     "title": "Introducing Search for Agents",
     "link": "https://blog.cloudflare.com/search-for-agents/",
     "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
@@ -295,17 +306,6 @@
     "timestamp": 1793628000.0,
     "isoDate": "2026-11-02T14:00:00+00:00",
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6427MMYH94N030R2BSS8Z72.01M6427NA85VEN498BC5RPEDXK.png"
-  },
-  {
-    "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-    "link": "https://blog.cloudflare.com/emudhra-patching/",
-    "summary": "Four, just four: that’s the key to break into any unpatched connection on the Internet that is using eMudhra certificates. Here’s how we quickly patched Cloudflare, what evidence we can see of attempted exploitation, and how much of the res…",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 30 Oct 2026 17:38:50 GMT",
-    "timestamp": 1793381930.0,
-    "isoDate": "2026-10-30T17:38:50+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M66XYHSQQJRRA4097AJD12PN.png"
   },
   {
     "title": "Experience the future of Media and Entertainment, Sports, and Advertising Technology at AWS re:Invent 2026",
