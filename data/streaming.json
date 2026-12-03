@@ -1,5 +1,16 @@
 [
   {
+    "title": "Varlock is joining Cloudflare",
+    "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 02 Dec 2026 14:00:00 GMT",
+    "timestamp": 1796220000.0,
+    "isoDate": "2026-12-02T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png"
+  },
+  {
     "title": "Post-quantum cryptography is still safe",
     "link": "https://blog.cloudflare.com/pq-is-still-safe/",
     "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are st…",
@@ -295,17 +306,6 @@
     "timestamp": 1793714400.0,
     "isoDate": "2026-11-03T14:00:00+00:00",
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6GJ6AY4JP65PWEN7N433797.01M6GJ6BBQ9P5FYVNPWDVKT2EY.png"
-  },
-  {
-    "title": "How we halved DNS build delay and cut memory use by 85%",
-    "link": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-    "summary": "Zone setting changes used to rebuild entire DNS zones, even ones with tens of millions of records. Here is how we built a planner that picks the smallest safe build, cutting full builds by 40%, peak memory by 85%, and halving build delay.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Mon, 02 Nov 2026 14:00:00 GMT",
-    "timestamp": 1793628000.0,
-    "isoDate": "2026-11-02T14:00:00+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6427MMYH94N030R2BSS8Z72.01M6427NA85VEN498BC5RPEDXK.png"
   },
   {
     "title": "Experience the future of Media and Entertainment, Sports, and Advertising Technology at AWS re:Invent 2026",
