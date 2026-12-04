@@ -1,5 +1,82 @@
 [
   {
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 17:32:04 +0530",
+    "timestamp": 1796385724.0,
+    "isoDate": "2026-12-04T12:02:04+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
+  },
+  {
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 17:06:14 +0530",
+    "timestamp": 1796384174.0,
+    "isoDate": "2026-12-04T11:36:14+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
+  },
+  {
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 16:31:47 +0530",
+    "timestamp": 1796382107.0,
+    "isoDate": "2026-12-04T11:01:47+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
+  },
+  {
+    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Goog…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 15:26:39 +0530",
+    "timestamp": 1796378199.0,
+    "isoDate": "2026-12-04T09:56:39+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
+  },
+  {
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique i…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 12:56:58 +0530",
+    "timestamp": 1796369218.0,
+    "isoDate": "2026-12-04T07:26:58+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
+  },
+  {
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the schem…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 12:38:57 +0530",
+    "timestamp": 1796368137.0,
+    "isoDate": "2026-12-04T07:08:57+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
+  },
+  {
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux t…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 04 Dec 2026 09:49:14 +0530",
+    "timestamp": 1796357954.0,
+    "isoDate": "2026-12-04T04:19:14+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
+  },
+  {
     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
     "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
     "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9…",
@@ -251,82 +328,5 @@
     "timestamp": 1796128587.0,
     "isoDate": "2026-12-01T12:36:27+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
-  },
-  {
-    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintai…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 17:03:30 +0530",
-    "timestamp": 1796124810.0,
-    "isoDate": "2026-12-01T11:33:30+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
-  },
-  {
-    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last …",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 15:53:27 +0530",
-    "timestamp": 1796120607.0,
-    "isoDate": "2026-12-01T10:23:27+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
-  },
-  {
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, t…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 15:07:01 +0530",
-    "timestamp": 1796117821.0,
-    "isoDate": "2026-12-01T09:37:01+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
-  },
-  {
-    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 13:08:25 +0530",
-    "timestamp": 1796110705.0,
-    "isoDate": "2026-12-01T07:38:25+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png"
-  },
-  {
-    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Cana…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 11:56:48 +0530",
-    "timestamp": 1796106408.0,
-    "isoDate": "2026-12-01T06:26:48+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
-  },
-  {
-    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-    "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of t…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 11:50:22 +0530",
-    "timestamp": 1796106022.0,
-    "isoDate": "2026-12-01T06:20:22+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png"
-  },
-  {
-    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-    "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history ena…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 01 Dec 2026 10:57:31 +0530",
-    "timestamp": 1796102851.0,
-    "isoDate": "2026-12-01T05:27:31+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
   }
 ]
