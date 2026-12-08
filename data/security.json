@@ -1,5 +1,49 @@
 [
   {
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter A…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 07 Dec 2026 23:20:04 +0530",
+    "timestamp": 1796665804.0,
+    "isoDate": "2026-12-07T17:50:04+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png"
+  },
+  {
+    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All fea…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 07 Dec 2026 21:42:42 +0530",
+    "timestamp": 1796659962.0,
+    "isoDate": "2026-12-07T16:12:42+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg"
+  },
+  {
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 07 Dec 2026 19:14:30 +0530",
+    "timestamp": 1796651070.0,
+    "isoDate": "2026-12-07T13:44:30+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
+  },
+  {
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carri…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 07 Dec 2026 18:26:26 +0530",
+    "timestamp": 1796648186.0,
+    "isoDate": "2026-12-07T12:56:26+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
+  },
+  {
     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
     "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
     "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents,…",
@@ -284,49 +328,5 @@
     "timestamp": 1796299412.0,
     "isoDate": "2026-12-03T12:03:32+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png"
-  },
-  {
-    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-    "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, …",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 03 Dec 2026 15:03:45 +0530",
-    "timestamp": 1796290425.0,
-    "isoDate": "2026-12-03T09:33:45+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg"
-  },
-  {
-    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-    "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with a…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 03 Dec 2026 14:26:46 +0530",
-    "timestamp": 1796288206.0,
-    "isoDate": "2026-12-03T08:56:46+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg"
-  },
-  {
-    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-    "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed d…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 03 Dec 2026 12:33:36 +0530",
-    "timestamp": 1796281416.0,
-    "isoDate": "2026-12-03T07:03:36+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg"
-  },
-  {
-    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-    "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carr…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 03 Dec 2026 12:14:42 +0530",
-    "timestamp": 1796280282.0,
-    "isoDate": "2026-12-03T06:44:42+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg"
   }
 ]
