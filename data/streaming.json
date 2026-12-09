@@ -1,5 +1,27 @@
 [
   {
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "timestamp": 1796824800.0,
+    "isoDate": "2026-12-09T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png"
+  },
+  {
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 09 Dec 2026 14:00:00 GMT",
+    "timestamp": 1796824800.0,
+    "isoDate": "2026-12-09T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png"
+  },
+  {
     "title": "Protect live streams with forensic watermarking on AWS Elemental MediaLive",
     "link": "https://aws.amazon.com/blogs/media/protect-live-streams-with-forensic-watermarking-on-aws-elemental-medialive/",
     "summary": "Piracy threatens live events the moment they broadcast. Standards-based A/B forensic watermarking in AWS Elemental MediaLive and AWS Elemental MediaPackage, with Amazon CloudFront, traces unauthorized redistribution back to a single viewer …",
@@ -306,28 +328,6 @@
     "timestamp": 1794229200.0,
     "isoDate": "2026-11-09T13:00:00+00:00",
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6SMAP95G344HRNFK6NRMGZN.png"
-  },
-  {
-    "title": "The post-quantum future of web privacy",
-    "link": "https://blog.cloudflare.com/vole-mole/",
-    "summary": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 06 Nov 2026 14:00:00 GMT",
-    "timestamp": 1793973600.0,
-    "isoDate": "2026-11-06T14:00:00+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6RNKQ9RKEJ9CKY6DGNF44RV.01M6RNKRJAQTN05BV66646AM7Z.png"
-  },
-  {
-    "title": "Agents aren’t humans (but they kinda are)",
-    "link": "https://blog.cloudflare.com/trusted-agent-delegation/",
-    "summary": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Thu, 05 Nov 2026 17:03:04 GMT",
-    "timestamp": 1793898184.0,
-    "isoDate": "2026-11-05T17:03:04+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6HXVQ0MH26TMB3HFFHA31DK.png"
   },
   {
     "title": "Experience the future of Media and Entertainment, Sports, and Advertising Technology at AWS re:Invent 2026",
