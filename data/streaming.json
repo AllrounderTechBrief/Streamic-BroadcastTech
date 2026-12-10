@@ -1,5 +1,16 @@
 [
   {
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 09 Dec 2026 20:27:24 GMT",
+    "timestamp": 1796848044.0,
+    "isoDate": "2026-12-09T20:27:24+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png"
+  },
+  {
     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
     "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
     "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
@@ -317,17 +328,6 @@
     "timestamp": 1794336711.0,
     "isoDate": "2026-11-10T18:51:51+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "Launching the Vite Ecosystem Fund",
-    "link": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
-    "summary": "Cloudflare is distributing the first $301,300 of the Vite Ecosystem Fund to open source projects and maintainers. The recipients were chosen by a panel of Vite stack core team members, including maintainers not employed by Cloudflare.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Mon, 09 Nov 2026 13:00:00 GMT",
-    "timestamp": 1794229200.0,
-    "isoDate": "2026-11-09T13:00:00+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M6SMAP95G344HRNFK6NRMGZN.png"
   },
   {
     "title": "Experience the future of Media and Entertainment, Sports, and Advertising Technology at AWS re:Invent 2026",
