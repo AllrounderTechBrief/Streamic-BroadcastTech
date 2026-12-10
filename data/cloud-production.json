@@ -1,5 +1,16 @@
 [
   {
+    "title": "Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion",
+    "link": "https://aws.amazon.com/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/",
+    "summary": "Server-side ad insertion hides the ad creative from the player, which breaks traditional viewability measurement. Learn how Deltatre's VESPER platform combines AWS Elemental MediaTailor with Datazoom's collector SDK to deliver IAB-certified…",
+    "source": "AWS for M&E Blog",
+    "category": "cloud-production",
+    "timeAgo": "Thu, 10 Dec 2026 16:58:12 +0000",
+    "timestamp": 1796921892.0,
+    "isoDate": "2026-12-10T16:58:12+00:00",
+    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/11/17/MEDIA-471-1.png"
+  },
+  {
     "title": "Protect live streams with forensic watermarking on AWS Elemental MediaLive",
     "link": "https://aws.amazon.com/blogs/media/protect-live-streams-with-forensic-watermarking-on-aws-elemental-medialive/",
     "summary": "Piracy threatens live events the moment they broadcast. Standards-based A/B forensic watermarking in AWS Elemental MediaLive and AWS Elemental MediaPackage, with Amazon CloudFront, traces unauthorized redistribution back to a single viewer …",
@@ -207,16 +218,5 @@
     "timestamp": 1791498560.0,
     "isoDate": "2026-10-08T22:29:20+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/01/Figure-1-File-Mover-Express-GUI-handling-a-live-transfer-of-a-camera-upload-with-a-running-throughput-and-ETA-summary.jpg"
-  },
-  {
-    "title": "AWS AI shines at IBC 2026",
-    "link": "https://aws.amazon.com/blogs/media/aws-ai-shines-at-ibc-2026/",
-    "summary": "From the halls of the RAI to local gatherings in Amsterdam, conversations around this year’s International Broadcasting Convention (IBC Show) centered on AI and collaboration. A reported 41,225 attendees from 170 countries and 1,300 exhibit…",
-    "source": "AWS for M&E Blog",
-    "category": "cloud-production",
-    "timeAgo": "Wed, 07 Oct 2026 20:45:43 +0000",
-    "timestamp": 1791405943.0,
-    "isoDate": "2026-10-07T20:45:43+00:00",
-    "imageUrl": "https://industrypartnermarketing.s3.us-east-2.amazonaws.com/Innovative-Dreams.mp4"
   }
 ]

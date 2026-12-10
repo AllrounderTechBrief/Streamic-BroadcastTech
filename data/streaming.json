@@ -1,5 +1,49 @@
 [
   {
+    "title": "Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion",
+    "link": "https://aws.amazon.com/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/",
+    "summary": "Server-side ad insertion hides the ad creative from the player, which breaks traditional viewability measurement. Learn how Deltatre's VESPER platform combines AWS Elemental MediaTailor with Datazoom's collector SDK to deliver IAB-certified…",
+    "source": "AWS for M&E Blog",
+    "category": "streaming",
+    "timeAgo": "Thu, 10 Dec 2026 16:58:12 +0000",
+    "timestamp": 1796921892.0,
+    "isoDate": "2026-12-10T16:58:12+00:00",
+    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/11/17/MEDIA-471-1.png"
+  },
+  {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Thu, 10 Dec 2026 14:02:57 GMT",
+    "timestamp": 1796911377.0,
+    "isoDate": "2026-12-10T14:02:57+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png"
+  },
+  {
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "timestamp": 1796911200.0,
+    "isoDate": "2026-12-10T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9H1XS7D0JPHFYMCA8ECB.png"
+  },
+  {
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the…",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Thu, 10 Dec 2026 10:00:00 GMT",
+    "timestamp": 1796896800.0,
+    "isoDate": "2026-12-10T10:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png"
+  },
+  {
     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
     "link": "https://blog.cloudflare.com/new-security-audit-skill/",
     "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
@@ -253,28 +297,6 @@
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B8M53647Q1KNRABY8VM2G7.png"
   },
   {
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "link": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 13 Nov 2026 19:26:07 GMT",
-    "timestamp": 1794597967.0,
-    "isoDate": "2026-11-13T19:26:07+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B3YN6VXD98D313GQ0MHPM2.png"
-  },
-  {
-    "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-    "link": "https://blog.cloudflare.com/spend-management/",
-    "summary": "Spend Management adds opt-in spending caps for Cloudflare Workers and Durable Objects, and more products soon. Here is how we built the metering pipeline that turns usage into runtime decisions.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 13 Nov 2026 14:00:00 GMT",
-    "timestamp": 1794578400.0,
-    "isoDate": "2026-11-13T14:00:00+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M79507GNA08VSCSPAXM0NCC3.png"
-  },
-  {
     "title": "Implement a generative AI Andon Cord for live media workflows on AWS",
     "link": "https://aws.amazon.com/blogs/media/implement-a-generative-ai-andon-cord-for-live-media-workflows-on-aws/",
     "summary": "The generative AI Andon Cord pattern gives operators runtime controls to disable, roll back, or constrain AI features in live media workflows in seconds, without redeploying. This post shows how to implement it on AWS using AWS Lambda envir…",
@@ -295,17 +317,6 @@
     "timestamp": 1794495693.0,
     "isoDate": "2026-11-12T15:01:33+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/11/11/Trends_Desktop_League-scaled.jpg"
-  },
-  {
-    "title": "Choosing QuePaxa, an unusual consensus algorithm",
-    "link": "https://blog.cloudflare.com/choosing-quepaxa/",
-    "summary": "Cloudflare is building an experimental consensus service using a never-before-deployed consensus algorithm, QuePaxa. In this post we explain how QuePaxa works and why we chose it.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Wed, 11 Nov 2026 14:24:46 GMT",
-    "timestamp": 1794407086.0,
-    "isoDate": "2026-11-11T14:24:46+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M73MMXB6M86NA1F97GH7Q8TG.png"
   },
   {
     "title": "NFL and AWS Big Data Bowl will bridge the gap from college to the pros",
@@ -427,16 +438,5 @@
     "timestamp": 1791498560.0,
     "isoDate": "2026-10-08T22:29:20+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/01/Figure-1-File-Mover-Express-GUI-handling-a-live-transfer-of-a-camera-upload-with-a-running-throughput-and-ETA-summary.jpg"
-  },
-  {
-    "title": "AWS AI shines at IBC 2026",
-    "link": "https://aws.amazon.com/blogs/media/aws-ai-shines-at-ibc-2026/",
-    "summary": "From the halls of the RAI to local gatherings in Amsterdam, conversations around this year’s International Broadcasting Convention (IBC Show) centered on AI and collaboration. A reported 41,225 attendees from 170 countries and 1,300 exhibit…",
-    "source": "AWS for M&E Blog",
-    "category": "streaming",
-    "timeAgo": "Wed, 07 Oct 2026 20:45:43 +0000",
-    "timestamp": 1791405943.0,
-    "isoDate": "2026-10-07T20:45:43+00:00",
-    "imageUrl": "https://industrypartnermarketing.s3.us-east-2.amazonaws.com/Innovative-Dreams.mp4"
   }
 ]
