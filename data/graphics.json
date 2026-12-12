@@ -1,16 +1,5 @@
 [
   {
-    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Sat, 12 Dec 2026 05:05:00 +0000",
-    "timestamp": 1797051900.0,
-    "isoDate": "2026-12-12T05:05:00+00:00",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip"
-  },
-  {
     "title": "Dow Drops 155, Nasdaq Climbs 254, S&P 500 Adds 20",
     "link": "https://tvnewscheck.com/business/article/dow-drops-155-nasdaq-climbs-254-sp-500-adds-20/",
     "summary": "Wall Street halted a global sell-off Friday after oil prices dropped and AI stocks stabilized, at least for now. The post Dow Drops 155, Nasdaq Climbs 254, S&P 500 Adds 20 appeared first on TV News Check.",
@@ -77,17 +66,6 @@
     "imageUrl": ""
   },
   {
-    "title": "Historical Wind Tunnel Gallery",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historica…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 19:22:28 +0000",
-    "timestamp": 1797016948.0,
-    "isoDate": "2026-12-11T19:22:28+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440"
-  },
-  {
     "title": "Former Lionsgate Exec Susan Hummel Joins Elevation Pictures As Distribution Head",
     "link": "https://tvnewscheck.com/programming/article/former-lionsgate-exec-susan-hummel-joins-elevation-pictures-as-distribution-head/",
     "summary": "Hummel will drive post-theatrical distribution strategy under president Noah Segal at the indie Canadian banner with key backing from Teddy Schwarzman’s Black Bear. The post Former Lionsgate Exec Susan Hummel Joins Elevation Pictures As Dis…",
@@ -130,94 +108,6 @@
     "timestamp": 1797011867.0,
     "isoDate": "2026-12-11T17:57:47+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "Basic Object Motion",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from …",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:05:34 +0000",
-    "timestamp": 1797008734.0,
-    "isoDate": "2026-12-11T17:05:34+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701"
-  },
-  {
-    "title": "Motion of Free Falling Object",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is movi…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:04:57 +0000",
-    "timestamp": 1797008697.0,
-    "isoDate": "2026-12-11T17:04:57+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600"
-  },
-  {
-    "title": "Free Fall without Air Resistance",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equat…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:04:40 +0000",
-    "timestamp": 1797008680.0,
-    "isoDate": "2026-12-11T17:04:40+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600"
-  },
-  {
-    "title": "Falling Object with Air Resistance",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:04:24 +0000",
-    "timestamp": 1797008664.0,
-    "isoDate": "2026-12-11T17:04:24+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600"
-  },
-  {
-    "title": "Aircraft Motion – Newton’s first law",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that …",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:03:30 +0000",
-    "timestamp": 1797008610.0,
-    "isoDate": "2026-12-11T17:03:30+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600"
-  },
-  {
-    "title": "Aircraft Translations",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, …",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:03:11 +0000",
-    "timestamp": 1797008591.0,
-    "isoDate": "2026-12-11T17:03:11+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600"
-  },
-  {
-    "title": "Airplane Parts and Function",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes …",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:02:03 +0000",
-    "timestamp": 1797008523.0,
-    "isoDate": "2026-12-11T17:02:03+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048"
-  },
-  {
-    "title": "Fuselage",
-    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the …",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Fri, 11 Dec 2026 17:01:46 +0000",
-    "timestamp": 1797008506.0,
-    "isoDate": "2026-12-11T17:01:46+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048"
   },
   {
     "title": "StreamGuys Helps WRUF Radio Cut Streaming Delay For Gators Fans",
