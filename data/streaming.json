@@ -1,5 +1,27 @@
 [
   {
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "link": "https://blog.cloudflare.com/pq-your-domain/",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps…",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Fri, 11 Dec 2026 15:59:41 GMT",
+    "timestamp": 1797004781.0,
+    "isoDate": "2026-12-11T15:59:41+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png"
+  },
+  {
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Fri, 11 Dec 2026 14:00:00 GMT",
+    "timestamp": 1796997600.0,
+    "isoDate": "2026-12-11T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png"
+  },
+  {
     "title": "Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion",
     "link": "https://aws.amazon.com/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/",
     "summary": "Server-side ad insertion hides the ad creative from the player, which breaks traditional viewability measurement. Learn how Deltatre's VESPER platform combines AWS Elemental MediaTailor with Datazoom's collector SDK to deliver IAB-certified…",
@@ -264,17 +286,6 @@
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7QEX0WPTPFDDEE77HAVYYGB.01M7QEX1A784VKSE3C9SPC0P30.png"
   },
   {
-    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-    "link": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-    "summary": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Tue, 17 Nov 2026 20:24:27 GMT",
-    "timestamp": 1794947067.0,
-    "isoDate": "2026-11-17T20:24:27+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
-  },
-  {
     "title": "EPG-enriched ad requests with CloudFront Functions and AWS Elemental MediaTailor",
     "link": "https://aws.amazon.com/blogs/media/epg-enriched-ad-requests-with-cloudfront-functions-and-aws-elemental-mediatailor/",
     "summary": "Linear TV ad requests often carry stale program metadata because viewer sessions stay open for hours while programs change. We show how to enrich every ad break with current EPG metadata using Amazon CloudFront Functions, CloudFront KeyValu…",
@@ -284,17 +295,6 @@
     "timestamp": 1794873889.0,
     "isoDate": "2026-11-17T00:04:49+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/11/16/MEDIA-444-1-1.png"
-  },
-  {
-    "title": "Kitesurf is now open source",
-    "link": "https://blog.cloudflare.com/kitesurf-open-source/",
-    "summary": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 13 Nov 2026 20:20:21 GMT",
-    "timestamp": 1794601221.0,
-    "isoDate": "2026-11-13T20:20:21+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B8M53647Q1KNRABY8VM2G7.png"
   },
   {
     "title": "Implement a generative AI Andon Cord for live media workflows on AWS",
