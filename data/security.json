@@ -1,5 +1,126 @@
 [
   {
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inbox…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 22:31:55 +0530",
+    "timestamp": 1797267715.0,
+    "isoDate": "2026-12-14T17:01:55+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg"
+  },
+  {
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in exto…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 22:22:05 +0530",
+    "timestamp": 1797267125.0,
+    "isoDate": "2026-12-14T16:52:05+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
+  },
+  {
+    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over priva…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 21:07:39 +0530",
+    "timestamp": 1797262659.0,
+    "isoDate": "2026-12-14T15:37:39+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
+  },
+  {
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Re…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 18:46:33 +0530",
+    "timestamp": 1797254193.0,
+    "isoDate": "2026-12-14T13:16:33+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
+  },
+  {
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package …",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 18:46:08 +0530",
+    "timestamp": 1797254168.0,
+    "isoDate": "2026-12-14T13:16:08+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
+  },
+  {
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+    "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged ide…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 17:10:03 +0530",
+    "timestamp": 1797248403.0,
+    "isoDate": "2026-12-14T11:40:03+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg"
+  },
+  {
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into a…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 16:29:08 +0530",
+    "timestamp": 1797245948.0,
+    "isoDate": "2026-12-14T10:59:08+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
+  },
+  {
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known a…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 15:33:00 +0530",
+    "timestamp": 1797242580.0,
+    "isoDate": "2026-12-14T10:03:00+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg"
+  },
+  {
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+    "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 14:58:23 +0530",
+    "timestamp": 1797240503.0,
+    "isoDate": "2026-12-14T09:28:23+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg"
+  },
+  {
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Code…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 13:27:25 +0530",
+    "timestamp": 1797235045.0,
+    "isoDate": "2026-12-14T07:57:25+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg"
+  },
+  {
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are b…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Mon, 14 Dec 2026 13:18:35 +0530",
+    "timestamp": 1797234515.0,
+    "isoDate": "2026-12-14T07:48:35+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg"
+  },
+  {
     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
     "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
     "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attribute…",
@@ -207,126 +328,5 @@
     "timestamp": 1796924598.0,
     "isoDate": "2026-12-10T17:43:18+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg"
-  },
-  {
-    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-    "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-    "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders of…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 21:53:21 +0530",
-    "timestamp": 1796919801.0,
-    "isoDate": "2026-12-10T16:23:21+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg"
-  },
-  {
-    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-    "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 19:30:57 +0530",
-    "timestamp": 1796911257.0,
-    "isoDate": "2026-12-10T14:00:57+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png"
-  },
-  {
-    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-    "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analys…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 16:49:29 +0530",
-    "timestamp": 1796901569.0,
-    "isoDate": "2026-12-10T11:19:29+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBEHOZVVRowm3KL29EyL4s-jmWUdig5nBgaXhxA9pyGTvrSMfXntIirVVPGXc4zY510rxObz1I9Cl7FlzwLm2FZ99zxlxlYW1adfG7wRABzJ4fYJAxlrCNqfDHqlDpeOBpYEetPUqPYJfjfcd70BmP1AFoWY5Zi_P6jokT8T0JNYXowJlXyxWN5FFx4JI/s1600/powershell-bit.jpg"
-  },
-  {
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct t…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 16:15:54 +0530",
-    "timestamp": 1796899554.0,
-    "isoDate": "2026-12-10T10:45:54+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhko0z3lSrYJ4YOdLxJpTCcgvHnXGUVshQnkJXRa9xKe9dRG3ZhmCMaoLCuYEL1Xz3iM3VI5uLR30GmgO8ZQ_GR173PdlV9aBlkHtWOZnkQurFAwMvyXbZp2sBEz-Ze_HHqHGvhwd-nWTunvMa-jHDdwt7mKLG2y1STGoYCdXTjtRe70d45FlYHZPd1gVEE/s1600/opencode.png"
-  },
-  {
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-    "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 12:57:01 +0530",
-    "timestamp": 1796887621.0,
-    "isoDate": "2026-12-10T07:27:01+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg"
-  },
-  {
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targ…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 12:11:22 +0530",
-    "timestamp": 1796884882.0,
-    "isoDate": "2026-12-10T06:41:22+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg"
-  },
-  {
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-    "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 s…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 11:55:53 +0530",
-    "timestamp": 1796883953.0,
-    "isoDate": "2026-12-10T06:25:53+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg"
-  },
-  {
-    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-    "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Thu, 10 Dec 2026 11:50:08 +0530",
-    "timestamp": 1796883608.0,
-    "isoDate": "2026-12-10T06:20:08+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg"
-  },
-  {
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 09 Dec 2026 22:58:54 +0530",
-    "timestamp": 1796837334.0,
-    "isoDate": "2026-12-09T17:28:54+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
-  },
-  {
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distribut…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 09 Dec 2026 20:24:01 +0530",
-    "timestamp": 1796828041.0,
-    "isoDate": "2026-12-09T14:54:01+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
-  },
-  {
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-    "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 09 Dec 2026 19:57:04 +0530",
-    "timestamp": 1796826424.0,
-    "isoDate": "2026-12-09T14:27:04+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
   }
 ]
