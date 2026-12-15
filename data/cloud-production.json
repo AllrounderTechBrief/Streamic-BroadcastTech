@@ -1,5 +1,16 @@
 [
   {
+    "title": "How TVNZ streamed the FIFA World Cup 2026™ at national scale on AWS",
+    "link": "https://aws.amazon.com/blogs/media/how-tvnz-streamed-the-fifa-world-cup-2026-at-national-scale-on-aws/",
+    "summary": "For the FIFA World Cup 2026, New Zealand's national broadcaster TVNZ rebuilt its TVNZ+ platform and launched its first paid streaming offering. Working with AWS Unified Operations for Media, TVNZ delivered its biggest-ever streaming event, …",
+    "source": "AWS for M&E Blog",
+    "category": "cloud-production",
+    "timeAgo": "Tue, 15 Dec 2026 00:16:55 +0000",
+    "timestamp": 1797293815.0,
+    "isoDate": "2026-12-15T00:16:55+00:00",
+    "imageUrl": "https://s.w.org/images/core/emoji/14.0.0/72x72/2122.png"
+  },
+  {
     "title": "Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion",
     "link": "https://aws.amazon.com/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/",
     "summary": "Server-side ad insertion hides the ad creative from the player, which breaks traditional viewability measurement. Learn how Deltatre's VESPER platform combines AWS Elemental MediaTailor with Datazoom's collector SDK to deliver IAB-certified…",
@@ -207,16 +218,5 @@
     "timestamp": 1791818276.0,
     "isoDate": "2026-10-12T15:17:56+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/11/Figure-1-scaled.jpg"
-  },
-  {
-    "title": "Introducing File Mover Express: Open source, high-performance file transfer to Amazon S3 for media workflows",
-    "link": "https://aws.amazon.com/blogs/media/introducing-file-mover-express-open-source-high-performance-file-transfer-to-amazon-s3-for-media-workflows/",
-    "summary": "In this post, we introduce File Mover Express, explain the value it delivers for media workflows, and show you how to get started with your first transfer.",
-    "source": "AWS for M&E Blog",
-    "category": "cloud-production",
-    "timeAgo": "Thu, 08 Oct 2026 22:29:20 +0000",
-    "timestamp": 1791498560.0,
-    "isoDate": "2026-10-08T22:29:20+00:00",
-    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/01/Figure-1-File-Mover-Express-GUI-handling-a-live-transfer-of-a-camera-upload-with-a-running-throughput-and-ETA-summary.jpg"
   }
 ]
