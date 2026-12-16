@@ -90,7 +90,7 @@
   {
     "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
     "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the…",
+    "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the…",
     "source": "Cloudflare Blog",
     "category": "streaming",
     "timeAgo": "Thu, 10 Dec 2026 10:00:00 GMT",
