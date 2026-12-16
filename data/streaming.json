@@ -1,5 +1,49 @@
 [
   {
+    "title": "MOS metrics for AWS Elemental MediaLive: Quality as viewers perceive it",
+    "link": "https://aws.amazon.com/blogs/media/mos-metrics-for-aws-elemental-medialive-quality-as-viewers-perceive-it/",
+    "summary": "AWS Elemental MediaLive publishes dozens of Amazon CloudWatch metrics, but none tells you how good a live stream looks and sounds. Learn how to turn those metrics into two perceptual quality scores, MOS-Audio and MOS-Video, using Amazon Clo…",
+    "source": "AWS for M&E Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 16 Dec 2026 16:43:07 +0000",
+    "timestamp": 1797439387.0,
+    "isoDate": "2026-12-16T16:43:07+00:00",
+    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/12/14/media-435-Fig1.png"
+  },
+  {
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 16 Dec 2026 14:01:07 GMT",
+    "timestamp": 1797429667.0,
+    "isoDate": "2026-12-16T14:01:07+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX5C0TG4M506VGWSYYBA3F.png"
+  },
+  {
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 16 Dec 2026 14:00:00 GMT",
+    "timestamp": 1797429600.0,
+    "isoDate": "2026-12-16T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png"
+  },
+  {
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "source": "Cloudflare Blog",
+    "category": "streaming",
+    "timeAgo": "Wed, 16 Dec 2026 14:00:00 GMT",
+    "timestamp": 1797429600.0,
+    "isoDate": "2026-12-16T14:00:00+00:00",
+    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png"
+  },
+  {
     "title": "How TVNZ streamed the FIFA World Cup 2026™ at national scale on AWS",
     "link": "https://aws.amazon.com/blogs/media/how-tvnz-streamed-the-fifa-world-cup-2026-at-national-scale-on-aws/",
     "summary": "For the FIFA World Cup 2026, New Zealand's national broadcaster TVNZ rebuilt its TVNZ+ platform and launched its first paid streaming offering. Working with AWS Unified Operations for Media, TVNZ delivered its biggest-ever streaming event, …",
@@ -231,28 +275,6 @@
     "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X91CB1DQF7DRZ96WG5VETW.png"
   },
   {
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 20 Nov 2026 20:00:45 GMT",
-    "timestamp": 1795204845.0,
-    "isoDate": "2026-11-20T20:00:45+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X76DTFTZ4PHVTH5XWJ37KT.png"
-  },
-  {
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "link": "https://blog.cloudflare.com/nginx2root/",
-    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Fri, 20 Nov 2026 01:58:29 GMT",
-    "timestamp": 1795139909.0,
-    "isoDate": "2026-11-20T01:58:29+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7V6N9XSHCT1GMC5KHVYE692.01M7V6NAA3FDH1YV1552W4P5P7.png"
-  },
-  {
     "title": "Secure token generation for Amazon IVS Real-Time Streaming with AWS WAF",
     "link": "https://aws.amazon.com/blogs/media/secure-token-generation-for-amazon-ivs-real-time-streaming-with-aws-waf/",
     "summary": "This post shows how to build a token-issuing service for Amazon IVS Real-Time Streaming with AWS WAF, Amazon API Gateway, AWS Lambda, and AWS Secrets Manager. It restricts a Real-Time stage by country and origin and signs tokens server-side…",
@@ -273,17 +295,6 @@
     "timestamp": 1795132787.0,
     "isoDate": "2026-11-19T23:59:47+00:00",
     "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/11/19/MEDIA-438-1.png"
-  },
-  {
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-    "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-    "source": "Cloudflare Blog",
-    "category": "streaming",
-    "timeAgo": "Thu, 19 Nov 2026 14:00:00 GMT",
-    "timestamp": 1795096800.0,
-    "isoDate": "2026-11-19T14:00:00+00:00",
-    "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R61QF048WWQ6F9XZ3TXEG9.01M7R61R40AS8MPD7CDPFJVBQG.png"
   },
   {
     "title": "Meet the Anzellans: Inside Imagineering R&D’s newest robotic characters",
@@ -427,16 +438,5 @@
     "timestamp": 1792963327.0,
     "isoDate": "2026-10-25T21:22:07+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "Finding the perfect moment: How Formula 1® uses AWS AI to search archives in seconds",
-    "link": "https://aws.amazon.com/blogs/media/finding-the-perfect-moment-how-formula-1-uses-aws-ai-to-search-archives-in-seconds/",
-    "summary": "F1 worked with AWS to migrate petabytes of footage from ageing tape robots, in multiple formats and proxy files, into Amazon Simple Storage Service (Amazon S3) alongside the live footage from every new race. That gave the sport one durable …",
-    "source": "AWS for M&E Blog",
-    "category": "streaming",
-    "timeAgo": "Mon, 12 Oct 2026 15:17:56 +0000",
-    "timestamp": 1791818276.0,
-    "isoDate": "2026-10-12T15:17:56+00:00",
-    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/11/Figure-1-scaled.jpg"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "title": "MOS metrics for AWS Elemental MediaLive: Quality as viewers perceive it",
+    "link": "https://aws.amazon.com/blogs/media/mos-metrics-for-aws-elemental-medialive-quality-as-viewers-perceive-it/",
+    "summary": "AWS Elemental MediaLive publishes dozens of Amazon CloudWatch metrics, but none tells you how good a live stream looks and sounds. Learn how to turn those metrics into two perceptual quality scores, MOS-Audio and MOS-Video, using Amazon Clo…",
+    "source": "AWS for M&E Blog",
+    "category": "cloud-production",
+    "timeAgo": "Wed, 16 Dec 2026 16:43:07 +0000",
+    "timestamp": 1797439387.0,
+    "isoDate": "2026-12-16T16:43:07+00:00",
+    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/12/14/media-435-Fig1.png"
+  },
+  {
     "title": "How TVNZ streamed the FIFA World Cup 2026™ at national scale on AWS",
     "link": "https://aws.amazon.com/blogs/media/how-tvnz-streamed-the-fifa-world-cup-2026-at-national-scale-on-aws/",
     "summary": "For the FIFA World Cup 2026, New Zealand's national broadcaster TVNZ rebuilt its TVNZ+ platform and launched its first paid streaming offering. Working with AWS Unified Operations for Media, TVNZ delivered its biggest-ever streaming event, …",
@@ -207,16 +218,5 @@
     "timestamp": 1792963327.0,
     "isoDate": "2026-10-25T21:22:07+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "Finding the perfect moment: How Formula 1® uses AWS AI to search archives in seconds",
-    "link": "https://aws.amazon.com/blogs/media/finding-the-perfect-moment-how-formula-1-uses-aws-ai-to-search-archives-in-seconds/",
-    "summary": "F1 worked with AWS to migrate petabytes of footage from ageing tape robots, in multiple formats and proxy files, into Amazon Simple Storage Service (Amazon S3) alongside the live footage from every new race. That gave the sport one durable …",
-    "source": "AWS for M&E Blog",
-    "category": "cloud-production",
-    "timeAgo": "Mon, 12 Oct 2026 15:17:56 +0000",
-    "timestamp": 1791818276.0,
-    "isoDate": "2026-10-12T15:17:56+00:00",
-    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/11/Figure-1-scaled.jpg"
   }
 ]
