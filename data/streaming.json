@@ -1,5 +1,16 @@
 [
   {
+    "title": "Deliver hyper-personalized streaming experiences with agentic AI",
+    "link": "https://aws.amazon.com/blogs/media/deliver-hyper-personalized-streaming-experiences-with-agentic-ai/",
+    "summary": "Recommendation engines predict what viewers watch but rarely adapt to the moment. This post shows how to add agentic experiences on Amazon Bedrock AgentCore that understand intent, ground live sports answers in real-time data, and personali…",
+    "source": "AWS for M&E Blog",
+    "category": "streaming",
+    "timeAgo": "Thu, 17 Dec 2026 14:42:16 +0000",
+    "timestamp": 1797518536.0,
+    "isoDate": "2026-12-17T14:42:16+00:00",
+    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/12/14/MEDIA-433-1.png"
+  },
+  {
     "title": "ABP drives FAST revenue with AWS Elemental MediaTailor Channel Assembly",
     "link": "https://aws.amazon.com/blogs/media/abp-drives-fast-revenue-with-aws-elemental-mediatailor-channel-assembly/",
     "summary": "ABP Network used AWS Elemental MediaTailor Channel Assembly to turn its existing video library into six Free Ad-Supported Streaming TV (FAST) channels, cutting channel launch time from about four weeks to a few hours and per-channel costs b…",
@@ -427,16 +438,5 @@
     "timestamp": 1793284580.0,
     "isoDate": "2026-10-29T14:36:20+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "AI-enriched ingestion pipelines for searchable live and VOD media on AWS",
-    "link": "https://aws.amazon.com/blogs/media/ai-enriched-ingestion-pipelines-for-searchable-live-and-vod-media-on-aws/",
-    "summary": "As organizations adopt TAMS and cloud-centered workflows through the Amazon Web Services (AWS) Cloud-Native Agile Production (CNAP) program, the opportunity is clear: Make content discoverable by what it contains rather than how it was tagg…",
-    "source": "AWS for M&E Blog",
-    "category": "streaming",
-    "timeAgo": "Tue, 27 Oct 2026 23:23:57 +0000",
-    "timestamp": 1793143437.0,
-    "isoDate": "2026-10-27T23:23:57+00:00",
-    "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2026/10/27/image1.jpg"
   }
 ]
