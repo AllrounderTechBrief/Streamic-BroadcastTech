@@ -1,5 +1,60 @@
 [
   {
+    "title": "Government confirms plans to open BBC iPlayer to other media providers",
+    "link": "https://www.tvbeurope.com/media-delivery/government-confirms-plans-to-open-bbc-iplayer-to-other-media-providers",
+    "summary": "The BBC Royal Charter white paper confirmed the new Charter will \"enable the BBC to invest in upgrading iPlayer into a world-class digital platform, and open it up to other media providers and content creators so it becomes the home for UK …",
+    "source": "TVBEurope",
+    "category": "broadcast-systems",
+    "timeAgo": "Thu, 17 Dec 2026 11:29:46 +0000",
+    "timestamp": 1797506986.0,
+    "isoDate": "2026-12-17T11:29:46+00:00",
+    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/11/BBC-iplayer-726x414.png"
+  },
+  {
+    "title": "How archive AI delivers more than faster search",
+    "link": "https://www.tvbeurope.com/artificial-intelligence/how-archive-ai-delivers-more-than-faster-search",
+    "summary": "Beyond speeding up search, AI-driven metadata extraction unlocks untapped commercial licensing opportunities, reduces external footage spending, and maximises the return on historical media assets, writes Ashish Agrawal, founder and CEO, Eo…",
+    "source": "TVBEurope",
+    "category": "broadcast-systems",
+    "timeAgo": "Thu, 17 Dec 2026 10:56:24 +0000",
+    "timestamp": 1797504984.0,
+    "isoDate": "2026-12-17T10:56:24+00:00",
+    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/12/ashish-headshot-726x968.jpg"
+  },
+  {
+    "title": "Bitpress enables on-demand automation with Rally integration",
+    "link": "https://www.tvbeurope.com/media-management/bitpress-enables-on-demand-automation-with-rally-integration",
+    "summary": "The integration aims to enable Rally users to add Bitpress automation across a range of production steps The post Bitpress enables on-demand automation with Rally integration appeared first on TVBEurope.",
+    "source": "TVBEurope",
+    "category": "broadcast-systems",
+    "timeAgo": "Thu, 17 Dec 2026 09:47:22 +0000",
+    "timestamp": 1797500842.0,
+    "isoDate": "2026-12-17T09:47:22+00:00",
+    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/12/Bitpress-SDVI-Rally-FeaturedImage-CoBranded-1600x900-1-726x408.jpg"
+  },
+  {
+    "title": "Framecastic introduces Compact SDI Codec for remote production",
+    "link": "https://www.tvbeurope.com/live-production/framecastic-introduces-compact-sdi-codec-for-remote-production",
+    "summary": "The small desktop unit includes eight SDI ports that work as an encoder or decoder The post Framecastic introduces Compact SDI Codec for remote production appeared first on TVBEurope.",
+    "source": "TVBEurope",
+    "category": "broadcast-systems",
+    "timeAgo": "Thu, 17 Dec 2026 09:10:40 +0000",
+    "timestamp": 1797498640.0,
+    "isoDate": "2026-12-17T09:10:40+00:00",
+    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/12/framecastic-six-two-726x908.png"
+  },
+  {
+    "title": "Save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor",
+    "link": "https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor/",
+    "summary": "You can save $2,000 USD on the SmallHD ULTRA 10 4K Portable Production Monitor and purchase it for $2,699 USD. Key features The SmallHD ULTRA 10 4K Portable Production Monitor features a 2000 cd/m² display for viewing in just about any indo…",
+    "source": "Newsshooter",
+    "category": "broadcast-systems",
+    "timeAgo": "Thu, 17 Dec 2026 07:54:42 +0000",
+    "timestamp": 1797494082.0,
+    "isoDate": "2026-12-17T07:54:42+00:00",
+    "imageUrl": ""
+  },
+  {
     "title": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro",
     "link": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
     "summary": "Stephan Wagner, a German cinematographer and colorist, has released Shitsukan Tools, color grading plugins for DaVinci Resolve Studio (Mac and Windows) and Final Cut Pro. According to Stephan, the tools were designed to think like film. Neg…",
@@ -352,17 +407,6 @@
     "imageUrl": ""
   },
   {
-    "title": "Save $80 USD on the Delkin Devices 256GB PRIME UHS-II SDXC Memory Card",
-    "link": "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card/",
-    "summary": "The Delkin Devices 256GB PRIME UHS-II SDXC Memory Card is on sale for $119.99 USD, which is a sizeable discount of $80 USD. Key features The PRIME UHS-II SDXC Memory Card has a storage capacity of 256GB and a UHS-II bus to support maximum r…",
-    "source": "Newsshooter",
-    "category": "broadcast-systems",
-    "timeAgo": "Mon, 14 Dec 2026 08:16:35 +0000",
-    "timestamp": 1797236195.0,
-    "isoDate": "2026-12-14T08:16:35+00:00",
-    "imageUrl": ""
-  },
-  {
     "title": "Marcus Ryder steps down as CEO of the Film and TV Charity",
     "link": "https://www.tvbeurope.com/business/people/marcus-ryder-steps-down-as-ceo-of-the-film-and-tv-charity",
     "summary": "Ryder said he is \"incredibly proud of what I have achieved during my time at the Charity and what we have accomplished together\" The post Marcus Ryder steps down as CEO of the Film and TV Charity appeared first on TVBEurope.",
@@ -394,49 +438,5 @@
     "timestamp": 1796979608.0,
     "isoDate": "2026-12-11T09:00:08+00:00",
     "imageUrl": ""
-  },
-  {
-    "title": "Open Broadcast Systems launches its lowest ever latency encoder",
-    "link": "https://www.tvbeurope.com/media-management/open-broadcast-systems-launches-its-lowest-ever-latency-encoder",
-    "summary": "Available in short-depth chassis for field applications, the C-200 Ultra supports premium contribution workflows with Ultra Low Latency HEVC The post Open Broadcast Systems launches its lowest ever latency encoder appeared first on TVBEurop…",
-    "source": "TVBEurope",
-    "category": "broadcast-systems",
-    "timeAgo": "Fri, 11 Dec 2026 08:56:32 +0000",
-    "timestamp": 1796979392.0,
-    "isoDate": "2026-12-11T08:56:32+00:00",
-    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/12/server_bezel-726x201.png"
-  },
-  {
-    "title": "Beyond linear and streaming: building broadcast infrastructure for a hybrid future",
-    "link": "https://www.tvbeurope.com/media-delivery/beyond-linear-and-streaming-building-broadcast-infrastructure-for-a-hybrid-future",
-    "summary": "Chris Pulis, chief technology officer, Globecast, explains how adapting to a shifting streaming market requires a hybrid approach to skillsets and infrastructure The post Beyond linear and streaming: building broadcast infrastructure for a …",
-    "source": "TVBEurope",
-    "category": "broadcast-systems",
-    "timeAgo": "Thu, 10 Dec 2026 10:51:54 +0000",
-    "timestamp": 1796899914.0,
-    "isoDate": "2026-12-10T10:51:54+00:00",
-    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2026/12/2021-Corp-Profile_Chris-Pulis.jpg"
-  },
-  {
-    "title": "YouTube adds support for MV-HEVC 3D video shot on iPhones",
-    "link": "https://www.tvbeurope.com/media-consumption/youtube-adds-support-for-mv-hevc-3d-video-shot-on-iphones",
-    "summary": "The new support is for “rectangular 3D videos”, where audiences see a stereoscopic image inside an ordinary frame rather than being immersed in the scene, said Google The post YouTube adds support for MV-HEVC 3D video shot on iPhones appear…",
-    "source": "TVBEurope",
-    "category": "broadcast-systems",
-    "timeAgo": "Thu, 10 Dec 2026 09:59:37 +0000",
-    "timestamp": 1796896777.0,
-    "isoDate": "2026-12-10T09:59:37+00:00",
-    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2024/02/Apple-Vision-Pro-availability-lifestyle-EyeSight_big.jpg.large_2x-726x484.jpg"
-  },
-  {
-    "title": "TF1, RTL and Bouygues Group sign MOU to create major French media player",
-    "link": "https://www.tvbeurope.com/business/tf1-rtl-and-bouygues-group-sign-mou-to-create-major-french-media-player",
-    "summary": "The MOU outlines proposals to create a leading French player with resources to ramp up growth and generate sustainable value The post TF1, RTL and Bouygues Group sign MOU to create major French media player appeared first on TVBEurope.",
-    "source": "TVBEurope",
-    "category": "broadcast-systems",
-    "timeAgo": "Thu, 10 Dec 2026 09:58:22 +0000",
-    "timestamp": 1796896702.0,
-    "isoDate": "2026-12-10T09:58:22+00:00",
-    "imageUrl": "https://www.tvbeurope.com/wp-content/uploads/2020/10/TF1-2-726x411.png"
   }
 ]
