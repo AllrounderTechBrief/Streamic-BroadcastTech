@@ -1,5 +1,27 @@
 [
   {
+    "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Thu, 17 Dec 2026 05:05:00 +0000",
+    "timestamp": 1797483900.0,
+    "isoDate": "2026-12-17T05:05:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip"
+  },
+  {
+    "title": "Terra’s Parting Shot",
+    "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Thu, 17 Dec 2026 05:00:00 +0000",
+    "timestamp": 1797483600.0,
+    "isoDate": "2026-12-17T05:00:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg"
+  },
+  {
     "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
     "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
     "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a contex…",
@@ -416,28 +438,6 @@
     "timestamp": 1797397500.0,
     "isoDate": "2026-12-16T05:05:00+00:00",
     "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip"
-  },
-  {
-    "title": "Aqua Satellite Eyes Punjab Fires",
-    "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-    "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 05:01:00 +0000",
-    "timestamp": 1797397260.0,
-    "isoDate": "2026-12-16T05:01:00+00:00",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip"
-  },
-  {
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact A…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 00:30:35 +0000",
-    "timestamp": 1797381035.0,
-    "isoDate": "2026-12-16T00:30:35+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536"
   },
   {
     "title": "Prepared for the unexpected: Jonathan Healey’s approach to live video",
