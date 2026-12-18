@@ -1,5 +1,60 @@
 [
   {
+    "title": "You Have Three Seconds: How CNN & NBCUniversal Are Rewriting The Rules Of Vertical Video",
+    "link": "https://tvnewscheck.com/journalism/article/you-have-three-seconds-how-cnn-nbcuniversal-are-rewriting-the-rules-of-vertical-video/",
+    "summary": "Leaders from CNN and NBCUniversal Local explained how they’re learning to hook viewers and reengineer workflows to meet the moment’s massive demand for vertical video in a panel this week at TVNewsCheck’s NewsTECHForum conference. The post …",
+    "source": "TV News Check",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 10:30:00 +0000",
+    "timestamp": 1797589800.0,
+    "isoDate": "2026-12-18T10:30:00+00:00",
+    "imageUrl": "https://tvnewscheck.com/wp-content/uploads/2026/12/Chase_Beverly-2026-NTF.jpg"
+  },
+  {
+    "title": "Vertical Video, Digital Twins & AI Graphics: Journalists Chart A New Path For News Storytelling",
+    "link": "https://tvnewscheck.com/journalism/article/vertical-video-digital-twins-ai-graphics-journalists-chart-a-new-path-for-news-storytelling/",
+    "summary": "Cutting-edge journalists showed a NewsTECHForum audience how they’re reshaping news storytelling through vertical video, AI-generated digital avatars and automated graphics — while keeping authenticity, trust and human editorial judgment at…",
+    "source": "TV News Check",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 10:25:00 +0000",
+    "timestamp": 1797589500.0,
+    "isoDate": "2026-12-18T10:25:00+00:00",
+    "imageUrl": "https://tvnewscheck.com/wp-content/uploads/2026/12/Hogan_Susan-2026-NTF.jpg"
+  },
+  {
+    "title": "Perseverance Update: The Martian Graffiti Artist",
+    "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+    "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect r…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 06:12:30 +0000",
+    "timestamp": 1797574350.0,
+    "isoDate": "2026-12-18T06:12:30+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&h=1086&fit=clip"
+  },
+  {
+    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 05:05:00 +0000",
+    "timestamp": 1797570300.0,
+    "isoDate": "2026-12-18T05:05:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip"
+  },
+  {
+    "title": "A Gold View of the Blue Planet",
+    "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+    "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 05:01:00 +0000",
+    "timestamp": 1797570060.0,
+    "isoDate": "2026-12-18T05:01:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip"
+  },
+  {
     "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
     "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
     "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astrona…",
@@ -352,17 +407,6 @@
     "imageUrl": ""
   },
   {
-    "title": "From Storycentric To Agent-Ready: Charting The Newsroom’s Next Chapter",
-    "link": "https://tvnewscheck.com/journalism/article/from-storycentric-to-agent-ready-charting-the-newsrooms-next-chapter/",
-    "summary": "DPP CEO Rowan de Pomerai told a NewsTECHForum audience Tuesday that AI held a surprising place on CTO’s priority list. The post From Storycentric To Agent-Ready: Charting The Newsroom’s Next Chapter appeared first on TV News Check.",
-    "source": "TV News Check",
-    "category": "graphics",
-    "timeAgo": "Thu, 17 Dec 2026 10:25:00 +0000",
-    "timestamp": 1797503100.0,
-    "isoDate": "2026-12-17T10:25:00+00:00",
-    "imageUrl": ""
-  },
-  {
     "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
     "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
     "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
@@ -394,50 +438,6 @@
     "timestamp": 1797462199.0,
     "isoDate": "2026-12-16T23:03:19+00:00",
     "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip"
-  },
-  {
-    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The t…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 21:08:26 +0000",
-    "timestamp": 1797455306.0,
-    "isoDate": "2026-12-16T21:08:26+00:00",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip"
-  },
-  {
-    "title": "‘Jimmy Kimmel Live!’ Renewed For One More Season At ABC, Summer Hosts Cut",
-    "link": "https://tvnewscheck.com/programming/article/jimmy-kimmel-live-renewed-for-one-more-season-at-abc-summer-hosts-cut/",
-    "summary": "The renewal through May 2028 follows the same pattern as last year. The post ‘Jimmy Kimmel Live!’ Renewed For One More Season At ABC, Summer Hosts Cut appeared first on TV News Check.",
-    "source": "TV News Check",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 20:44:53 +0000",
-    "timestamp": 1797453893.0,
-    "isoDate": "2026-12-16T20:44:53+00:00",
-    "imageUrl": ""
-  },
-  {
-    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-    "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodi…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 18:53:01 +0000",
-    "timestamp": 1797447181.0,
-    "isoDate": "2026-12-16T18:53:01+00:00",
-    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&h=150&fit=clip"
-  },
-  {
-    "title": "OSIRIS-APEX Sees Earth from a Distance",
-    "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, ca…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 16 Dec 2026 16:45:01 +0000",
-    "timestamp": 1797439501.0,
-    "isoDate": "2026-12-16T16:45:01+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048"
   },
   {
     "title": "Prepared for the unexpected: Jonathan Healey’s approach to live video",
