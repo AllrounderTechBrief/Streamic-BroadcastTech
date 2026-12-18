@@ -1,5 +1,49 @@
 [
   {
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 18 Dec 2026 17:32:23 +0530",
+    "timestamp": 1797595343.0,
+    "isoDate": "2026-12-18T12:02:23+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
+  },
+  {
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 18 Dec 2026 17:07:38 +0530",
+    "timestamp": 1797593858.0,
+    "isoDate": "2026-12-18T11:37:38+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
+  },
+  {
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to …",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 18 Dec 2026 16:55:19 +0530",
+    "timestamp": 1797593119.0,
+    "isoDate": "2026-12-18T11:25:19+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
+  },
+  {
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests pas…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Fri, 18 Dec 2026 16:43:35 +0530",
+    "timestamp": 1797592415.0,
+    "isoDate": "2026-12-18T11:13:35+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
+  },
+  {
     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, ci…",
@@ -55,9 +99,9 @@
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
   },
   {
-    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the sys…",
+    "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code …",
     "source": "The Hacker News",
     "category": "security",
     "timeAgo": "Fri, 18 Dec 2026 10:48:19 +0530",
@@ -284,49 +328,5 @@
     "timestamp": 1797434171.0,
     "isoDate": "2026-12-16T15:16:11+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
-  },
-  {
-    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reache…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 16 Dec 2026 18:24:08 +0530",
-    "timestamp": 1797425648.0,
-    "isoDate": "2026-12-16T12:54:08+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg"
-  },
-  {
-    "title": "Rebuild the planet",
-    "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked …",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 16 Dec 2026 17:16:04 +0530",
-    "timestamp": 1797421564.0,
-    "isoDate": "2026-12-16T11:46:04+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg"
-  },
-  {
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 16 Dec 2026 16:54:34 +0530",
-    "timestamp": 1797420274.0,
-    "isoDate": "2026-12-16T11:24:34+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg"
-  },
-  {
-    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-    "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which rela…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Wed, 16 Dec 2026 15:54:02 +0530",
-    "timestamp": 1797416642.0,
-    "isoDate": "2026-12-16T10:24:02+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg"
   }
 ]
