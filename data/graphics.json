@@ -1,5 +1,49 @@
 [
   {
+    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Sun, 20 Dec 2026 05:05:00 +0000",
+    "timestamp": 1797743100.0,
+    "isoDate": "2026-12-20T05:05:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip"
+  },
+  {
+    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Sat, 19 Dec 2026 05:05:00 +0000",
+    "timestamp": 1797656700.0,
+    "isoDate": "2026-12-19T05:05:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip"
+  },
+  {
+    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+    "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+    "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are …",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Sat, 19 Dec 2026 03:21:02 +0000",
+    "timestamp": 1797650462.0,
+    "isoDate": "2026-12-19T03:21:02+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365"
+  },
+  {
+    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+    "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+    "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (R…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 23:22:21 +0000",
+    "timestamp": 1797636141.0,
+    "isoDate": "2026-12-18T23:22:21+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048"
+  },
+  {
     "title": "Dow Climbs 601, Nasdaq Gains 468, S&P 500 Adds 105",
     "link": "https://tvnewscheck.com/business/article/dow-climbs-601-nasdaq-gains-468-sp-500-adds-105/",
     "summary": "U.S. stocks rallied Friday to the finish of their best three-day stretch since two Aprils ago. The post Dow Climbs 601, Nasdaq Gains 468, S&P 500 Adds 105 appeared first on TV News Check.",
@@ -9,6 +53,17 @@
     "timestamp": 1797629370.0,
     "isoDate": "2026-12-18T21:29:30+00:00",
     "imageUrl": ""
+  },
+  {
+    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 20:21:49 +0000",
+    "timestamp": 1797625309.0,
+    "isoDate": "2026-12-18T20:21:49+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048"
   },
   {
     "title": "Newsweek Files Class-Action Suit Against OpenAI Over Scraping Of Its Journalism",
@@ -31,6 +86,17 @@
     "timestamp": 1797623652.0,
     "isoDate": "2026-12-18T19:54:12+00:00",
     "imageUrl": ""
+  },
+  {
+    "title": "NASA Takes Quantum Communications to Skies",
+    "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 19:22:10 +0000",
+    "timestamp": 1797621730.0,
+    "isoDate": "2026-12-18T19:22:10+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048"
   },
   {
     "title": "Genevieve Bujold, Star Of ‘Dead Ringers,’ ‘Coma,’ Dies At 84",
@@ -77,6 +143,39 @@
     "imageUrl": ""
   },
   {
+    "title": "Space Station Festivities",
+    "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+    "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 17:10:13 +0000",
+    "timestamp": 1797613813.0,
+    "isoDate": "2026-12-18T17:10:13+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048"
+  },
+  {
+    "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+    "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+    "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonf…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 16:56:28 +0000",
+    "timestamp": 1797612988.0,
+    "isoDate": "2026-12-18T16:56:28+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&h=2048&fit=clip"
+  },
+  {
+    "title": "EIC: Earth Science Technology Office",
+    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO …",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "timestamp": 1797609600.0,
+    "isoDate": "2026-12-18T16:00:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&h=150&fit=clip"
+  },
+  {
     "title": "WMAQ Chicago To Carry Bears-Packers Christmas Game On Netflix",
     "link": "https://tvnewscheck.com/programming/article/wmaq-chicago-to-carry-bears-packers-christmas-game-on-netflix/",
     "summary": "WMAQ Chicago (NBC 5) will serve as the local broadcast carrier for the Christmas Day Bears-Packers game on Netflix, giving viewers expanded pregame, in-game and postgame coverage around the holiday … The post WMAQ Chicago To Carry Bears-Pac…",
@@ -86,6 +185,17 @@
     "timestamp": 1797609037.0,
     "isoDate": "2026-12-18T15:50:37+00:00",
     "imageUrl": ""
+  },
+  {
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missio…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Fri, 18 Dec 2026 15:42:24 +0000",
+    "timestamp": 1797608544.0,
+    "isoDate": "2026-12-18T15:42:24+00:00",
+    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048"
   },
   {
     "title": "Quinn Pacini Named WLNS Lansing VP-GM",
