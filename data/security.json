@@ -1,5 +1,49 @@
 [
   {
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small …",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 23 Dec 2026 22:20:51 +0530",
+    "timestamp": 1798044651.0,
+    "isoDate": "2026-12-23T16:50:51+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
+  },
+  {
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 23 Dec 2026 21:39:00 +0530",
+    "timestamp": 1798042140.0,
+    "isoDate": "2026-12-23T16:09:00+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
+  },
+  {
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. …",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 23 Dec 2026 21:13:25 +0530",
+    "timestamp": 1798040605.0,
+    "isoDate": "2026-12-23T15:43:25+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
+  },
+  {
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace l…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 23 Dec 2026 20:59:06 +0530",
+    "timestamp": 1798039746.0,
+    "isoDate": "2026-12-23T15:29:06+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
+  },
+  {
     "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
     "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed…",
@@ -284,49 +328,5 @@
     "timestamp": 1797852625.0,
     "isoDate": "2026-12-21T11:30:25+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg"
-  },
-  {
-    "title": "Your Post-Quantum Migration Needs Five Deadlines",
-    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-    "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quant…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 17:00:00 +0530",
-    "timestamp": 1797852600.0,
-    "isoDate": "2026-12-21T11:30:00+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg"
-  },
-  {
-    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-    "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (De…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 12:57:23 +0530",
-    "timestamp": 1797838043.0,
-    "isoDate": "2026-12-21T07:27:23+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg"
-  },
-  {
-    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw'…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Sat, 19 Dec 2026 12:53:54 +0530",
-    "timestamp": 1797665034.0,
-    "isoDate": "2026-12-19T07:23:54+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png"
-  },
-  {
-    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Sat, 19 Dec 2026 12:27:04 +0530",
-    "timestamp": 1797663424.0,
-    "isoDate": "2026-12-19T06:57:04+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png"
   }
 ]
