@@ -1,5 +1,49 @@
 [
   {
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involve…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Thu, 24 Dec 2026 14:54:19 +0530",
+    "timestamp": 1798104259.0,
+    "isoDate": "2026-12-24T09:24:19+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
+  },
+  {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Thu, 24 Dec 2026 14:54:16 +0530",
+    "timestamp": 1798104256.0,
+    "isoDate": "2026-12-24T09:24:16+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
+  },
+  {
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Thu, 24 Dec 2026 12:02:03 +0530",
+    "timestamp": 1798093923.0,
+    "isoDate": "2026-12-24T06:32:03+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
+  },
+  {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of acti…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Thu, 24 Dec 2026 11:18:28 +0530",
+    "timestamp": 1798091308.0,
+    "isoDate": "2026-12-24T05:48:28+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
+  },
+  {
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scan…",
@@ -284,49 +328,5 @@
     "timestamp": 1797876584.0,
     "isoDate": "2026-12-21T18:09:44+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg"
-  },
-  {
-    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky i…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 23:26:57 +0530",
-    "timestamp": 1797875817.0,
-    "isoDate": "2026-12-21T17:56:57+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
-  },
-  {
-    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-    "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job intervie…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 20:40:41 +0530",
-    "timestamp": 1797865841.0,
-    "isoDate": "2026-12-21T15:10:41+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
-  },
-  {
-    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 17:59:54 +0530",
-    "timestamp": 1797856194.0,
-    "isoDate": "2026-12-21T12:29:54+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg"
-  },
-  {
-    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API …",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 21 Dec 2026 17:51:36 +0530",
-    "timestamp": 1797855696.0,
-    "isoDate": "2026-12-21T12:21:36+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
   }
 ]
