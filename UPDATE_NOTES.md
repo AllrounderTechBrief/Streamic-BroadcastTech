@@ -218,7 +218,7 @@ A: Yes! Use private GitHub repo or add authentication via Netlify.
 
 **Main Website Issues:** See streamic-2026/README.md  
 **Monitoring Issues:** See streamic-monitoring/README.md  
-**General Help:** itabmum@gmail.com
+**General Help:** feedback@thestreamic.in
 
 ---
 

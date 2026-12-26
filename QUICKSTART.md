@@ -58,7 +58,7 @@ git push origin main
 ### 1. Customize Your Site (5 minutes)
 ```bash
 # Update contact email
-find . -name "*.html" -exec sed -i 's/itabmum@gmail.com/your@email.com/g' {} +
+find . -name "*.html" -exec sed -i 's/feedback@thestreamic.in/your@email.com/g' {} +
 
 # Customize colors (optional)
 nano style.css  # Edit CSS variables
@@ -230,7 +230,7 @@ mogrify -quality 85 assets/*.png
 
 - **Documentation**: See README.md, DEPLOYMENT.md, FEATURES.md
 - **GitHub Issues**: Create an issue in your repo
-- **Email**: itabmum@gmail.com
+- **Email**: feedback@thestreamic.in
 - **Community**: Share your deployment!
 
 ## ✅ Success Checklist

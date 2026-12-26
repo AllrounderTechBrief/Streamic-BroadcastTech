@@ -9,7 +9,7 @@
 - [ ] Test assets on mobile devices
 
 ### Configuration
-- [ ] Update email in all HTML files (replace itabmum@gmail.com)
+- [ ] Update email in all HTML files (replace feedback@thestreamic.in)
 - [ ] Customize colors in `style.css` (optional)
 - [ ] Review RSS sources in `scripts/fetch_rss.py`
 - [ ] Set desired update frequency in `.github/workflows/update.yml`

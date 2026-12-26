@@ -292,7 +292,7 @@ Target benchmarks:
 ## 📧 Contact
 
 **Creator**: Prerak Mehta  
-**Email**: itabmum@gmail.com  
+**Email**: feedback@thestreamic.in  
 **Purpose**: Independent broadcast technology news aggregation
 
 ## 📄 License

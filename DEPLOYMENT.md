@@ -159,7 +159,7 @@ Edit `style.css`:
 ```
 
 ### Update Contact Email
-Replace `itabmum@gmail.com` in:
+Replace `feedback@thestreamic.in` in:
 - `contact.html`
 - `about.html`
 - `privacy.html`
@@ -239,7 +239,7 @@ mogrify -resize 1200x675 -quality 85 assets/*.png
 
 ### Getting Help
 - GitHub Issues: Create an issue in your repository
-- Email: itabmum@gmail.com
+- Email: feedback@thestreamic.in
 - Documentation: See README.md
 
 ## Security

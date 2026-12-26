@@ -397,7 +397,7 @@ All files included and production-ready:
 ## 📞 Support & Contact
 
 **Creator**: Prerak Mehta  
-**Email**: itabmum@gmail.com  
+**Email**: feedback@thestreamic.in  
 **Project**: The Streamic  
 **Version**: 2026 Edition  
 **License**: © 2026 The Streamic
