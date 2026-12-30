@@ -1,5 +1,27 @@
 [
   {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citin…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 30 Dec 2026 10:48:45 +0530",
+    "timestamp": 1798607925.0,
+    "isoDate": "2026-12-30T05:18:45+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
+  },
+  {
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, th…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Wed, 30 Dec 2026 08:08:42 +0530",
+    "timestamp": 1798598322.0,
+    "isoDate": "2026-12-30T02:38:42+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
+  },
+  {
     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December …",
@@ -306,27 +328,5 @@
     "timestamp": 1798236654.0,
     "isoDate": "2026-12-25T22:10:54+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
-  },
-  {
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Fri, 25 Dec 2026 23:58:52 +0530",
-    "timestamp": 1798223332.0,
-    "isoDate": "2026-12-25T18:28:52+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
-  },
-  {
-    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no …",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Fri, 25 Dec 2026 22:49:21 +0530",
-    "timestamp": 1798219161.0,
-    "isoDate": "2026-12-25T17:19:21+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
   }
 ]
