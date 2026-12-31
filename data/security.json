@@ -1,5 +1,16 @@
 [
   {
+    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be u…",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Thu, 31 Dec 2026 06:44:13 +0530",
+    "timestamp": 1798679653.0,
+    "isoDate": "2026-12-31T01:14:13+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg"
+  },
+  {
     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
     "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
     "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned…",
@@ -317,16 +328,5 @@
     "timestamp": 1798431380.0,
     "isoDate": "2026-12-28T04:16:20+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
-  },
-  {
-    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-    "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed hi…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Mon, 28 Dec 2026 09:19:24 +0530",
-    "timestamp": 1798429764.0,
-    "isoDate": "2026-12-28T03:49:24+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
   }
 ]
