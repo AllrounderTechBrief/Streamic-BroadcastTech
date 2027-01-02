@@ -1,5 +1,16 @@
 [
   {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed …",
+    "source": "The Hacker News",
+    "category": "security",
+    "timeAgo": "Sat, 02 Jan 2027 07:22:58 +0530",
+    "timestamp": 1798854778.0,
+    "isoDate": "2027-01-02T01:52:58+00:00",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg"
+  },
+  {
     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
     "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
     "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. A…",
@@ -317,16 +328,5 @@
     "timestamp": 1798530625.0,
     "isoDate": "2026-12-29T07:50:25+00:00",
     "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
-  },
-  {
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterda…",
-    "source": "The Hacker News",
-    "category": "security",
-    "timeAgo": "Tue, 29 Dec 2026 09:48:04 +0530",
-    "timestamp": 1798517884.0,
-    "isoDate": "2026-12-29T04:18:04+00:00",
-    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg"
   }
 ]
