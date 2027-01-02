@@ -1,5 +1,16 @@
 [
   {
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating u…",
+    "source": "NASA",
+    "category": "graphics",
+    "timeAgo": "Sat, 02 Jan 2027 05:05:00 +0000",
+    "timestamp": 1798866300.0,
+    "isoDate": "2027-01-02T05:05:00+00:00",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip"
+  },
+  {
     "title": "Rose Bowl Game Postponed Until Saturday Due To Heavy California Rain",
     "link": "https://tvnewscheck.com/programming/article/rose-bowl-game-postponed-until-saturday-due-to-heavy-california-rain/",
     "summary": "The postponement was announced Friday afternoon in a joint statement by College Football Playoff, Tournament of Roses, the City of Pasadena, the Rose Bowl Stadium, the SEC, the ACC, and Wake Forest University and the University of Texas. Ki…",
@@ -240,17 +251,6 @@
     "timestamp": 1798658499.0,
     "isoDate": "2026-12-30T19:21:39+00:00",
     "imageUrl": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
-  },
-  {
-    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-    "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-    "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environmen…",
-    "source": "NASA",
-    "category": "graphics",
-    "timeAgo": "Wed, 30 Dec 2026 19:07:59 +0000",
-    "timestamp": 1798657679.0,
-    "isoDate": "2026-12-30T19:07:59+00:00",
-    "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490"
   },
   {
     "title": "Local CTV Ad Spend To Rise 14.3% Next Year",
